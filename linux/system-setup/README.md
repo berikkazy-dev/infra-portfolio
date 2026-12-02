@@ -31,7 +31,6 @@ Installed Ubuntu Server on VMware and performed initial system setup.
 - Changed file1 owner to testuser
 
 ### 📸 Screenshots
-![01_ls_l_initial](images/01_ls_l_initial.png)
 
 ![02_ls_l_owner_changed](images/02_ls_l_owner_changed.png)
 
@@ -82,6 +81,4 @@ Configured user and group management, set up sudo privileges, and validated acce
 
 ### 📸 Screenshots
 ![04_user_group_setup](images/04_user_group_setup.png)
-
-![05_sudo_verification](images/05_sudo_verification.png)
 
