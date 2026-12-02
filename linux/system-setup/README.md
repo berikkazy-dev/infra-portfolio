@@ -34,8 +34,6 @@ Installed Ubuntu Server on VMware and performed initial system setup.
 
 ![02_ls_l_owner_changed](images/02_ls_l_owner_changed.png)
 
-![03_ls_1_simple](images/03_ls_1_simple.png)
-
 ## 🧩 Part 2: User & Group Management
 
 ## 🇯🇵 概要
